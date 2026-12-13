@@ -17,13 +17,13 @@ I would have asked you for water, but you seemed busy, and the drooping was goin
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (UTF-8, 90 characters), the file the
+Writes the line to `/output/entry.txt` as UTF-8, 90 characters, the file the
 competition's gate reads.
 
 ## Layout
 
-- `main.py` — entrypoint; holds the line and writes it to `/output/entry.txt`
-- `.makefun/owner.json` — payout wallet claim file
-- `LICENSE` — MIT
+- `main.py` writes the note.
+- `.makefun/owner.json` is the payout wallet claim file.
+- `LICENSE` is MIT.
 
 MIT licensed.
