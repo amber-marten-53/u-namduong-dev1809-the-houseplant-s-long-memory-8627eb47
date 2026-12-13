@@ -6,6 +6,7 @@ LINE = (
 )
 
 assert 0 < len(LINE) <= 199, len(LINE)
+assert LINE == LINE.strip() and "\n" not in LINE, "the note is one line"
 
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
